@@ -88,8 +88,9 @@ jobs:
       # 8. Install Dart Sass
       - name: Install Dart Sass
         run: |
-          npm install -g sass@latest
-          sass --version
+          sudo snap install dart-sass
+          which sass
+          sass --embedded --version
 
       # 9. Build Hugo website
       - name: Build Hugo website
