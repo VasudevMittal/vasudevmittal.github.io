@@ -9,7 +9,7 @@
       ],
       "journal": "Monthly Notices of the Royal Astronomical Society",
       "doi": "10.1093/mnras/stad3706",
-      "citations": 46,
+      "citations": 45,
       "position": 1,
       "total_authors": 3,
       "alphabetical": false,
@@ -86,7 +86,7 @@
       ],
       "journal": "Monthly Notices of the Royal Astronomical Society",
       "doi": "10.1093/mnras/stae2776",
-      "citations": 16,
+      "citations": 15,
       "position": 2,
       "total_authors": 3,
       "alphabetical": false,
@@ -94,6 +94,17 @@
     }
   ],
   "collaboration": [
+    {
+      "title": "CosmoVerse Data Challenge: How Tip of the Red Giant Branch Analysis Choices Shape the Inferred Hubble Constant",
+      "authors": [],
+      "journal": "",
+      "doi": null,
+      "citations": 0,
+      "position": null,
+      "total_authors": 0,
+      "alphabetical": false,
+      "year": null
+    },
     {
       "title": "The Cosmic Radio Dipole and Observer Effects in SKA all-sky surveys",
       "authors": [],
