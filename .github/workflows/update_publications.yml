@@ -85,24 +85,31 @@ jobs:
           hugo-version: "latest"
           extended: true
 
-      # 8. Install Dart Sass
+      # Install Dart Sass and create executable alias
       - name: Install Dart Sass
         run: |
           sudo snap install dart-sass
+          sudo snap alias dart-sass sass
           which sass
           sass --embedded --version
 
-      # 9. Build Hugo website
+      # Verify environment
+      - name: Verify Hugo environment
+        run: |
+          hugo version
+          hugo env
+
+      # Build website
       - name: Build Hugo website
         run: hugo --minify
 
-      # 10. Upload GitHub Pages artifact
+      # Upload website
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
 
-      # 11. Deploy website
+      # Deploy website
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
