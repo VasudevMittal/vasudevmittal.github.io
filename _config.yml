@@ -1,0 +1,5 @@
+title: Vasudev Mittal
+description: Testing the Cosmological Principle through observational cosmology and Bayesian inference.
+url: "https://vasudevmittal.github.io"
+baseurl: ""
+exclude: [Gemfile, Gemfile.lock, README.md, vendor, AGENTS.md, agents, assets/documents, "*.ipynb", "*.pkl", CHANGELOG.md]

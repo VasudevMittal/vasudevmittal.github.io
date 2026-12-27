@@ -1,0 +1,23 @@
+[
+  {
+    "number": "01",
+    "title": "Bayesian methodology",
+    "short": "Developing statistical frameworks that incorporate complementary information to improve cosmic dipole inference.",
+    "body": "How can we extract more reliable dipole measurements from astronomical surveys? My work develops Bayesian frameworks that incorporate additional sources of information into the inference, with attention to survey selection, masks and source counts.",
+    "future": "Develop and assess methods that combine complementary information within a consistent statistical framework."
+  },
+  {
+    "number": "02",
+    "title": "Observational tests of isotropy",
+    "short": "Applying Bayesian methods to new astronomical catalogues to test isotropy across the observable Universe.",
+    "body": "I apply Bayesian methods to measurements of the cosmic dipole in astronomical catalogues, including the optical Quaia quasar sample and radio surveys. These measurements offer complementary tests of large-scale isotropy.",
+    "future": "Extend these methods to new catalogues and assess the consistency of measurements across datasets."
+  },
+  {
+    "number": "03",
+    "title": "Cosmological implications",
+    "short": "Investigating how large-scale anisotropies may affect two-point statistics and other cosmological observables.",
+    "body": "The dipole is also relevant to other cosmological measurements. I investigate the sensitivity of two-point correlations, including the integrated Sachs–Wolfe effect and galaxy auto-power spectra, to large-scale anisotropies.",
+    "future": "Explore the connections between dipole measurements and other cosmological observables without presupposing a violation of isotropy."
+  }
+]

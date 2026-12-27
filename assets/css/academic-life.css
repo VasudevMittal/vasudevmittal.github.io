@@ -1,0 +1,584 @@
+/* Academic Life only: editorial layout, chamfered tabs and timelines. */
+
+.al-page {
+    --al-maroon: var(--maroon);
+    --al-rose: #eedde0;
+    --al-rule: #d5cfc6;
+    --al-cut: 15px;
+}
+
+/* Give the three-column editorial view room without changing other pages. */
+
+main.shell:has(> .al-page) {
+    max-width: 1500px;
+}
+
+.al-page .eyebrow {
+    color: var(--al-maroon);
+}
+
+.al-page .page-intro {
+    padding-bottom: 32px;
+}
+
+.al-subtitle {
+    font: italic 1.16rem/1.5 var(--serif);
+    color: var(--ink);
+    margin-bottom: 0;
+}
+
+.al-page .al-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 32px;
+}
+
+.al-page .al-tabs {
+    gap: 10px;
+}
+
+.al-page .al-tabs a {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    border: 0;
+    background: transparent;
+    padding: 12px 10px;
+    color: var(--ink);
+    font: 1rem/1.35 var(--serif);
+    text-decoration: none;
+}
+
+.al-tabs a::before,
+.al-tabs a::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    clip-path: polygon(
+        0 0,
+        calc(100% - var(--al-cut)) 0,
+        100% var(--al-cut),
+        100% 100%,
+        var(--al-cut) 100%,
+        0 calc(100% - var(--al-cut))
+    );
+}
+
+.al-tabs a::before {
+    inset: 0;
+    background: var(--tab-border);
+}
+
+.al-tabs a::after {
+    inset: 1px;
+    background: var(--paper);
+}
+
+.al-page .al-tabs a[aria-selected="true"] {
+    background: transparent;
+    color: white;
+    font-weight: 600;
+}
+
+.al-tabs a[aria-selected="true"]::before,
+.al-tabs a[aria-selected="true"]::after {
+    background: var(--al-maroon);
+}
+
+.al-tabs a:not([aria-selected="true"]):hover::after {
+    background: var(--tab-hover);
+}
+
+.al-page a:focus-visible {
+    outline: 2px solid var(--al-maroon);
+    outline-offset: 3px;
+}
+
+.al-content {
+    min-width: 0;
+    border-left: 1px solid var(--al-rule);
+    padding-left: 32px;
+}
+
+.al-panel-header {
+    text-align: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--al-rule);
+    margin-bottom: 24px;
+}
+
+.al-panel-header h2 {
+    margin-bottom: .3em;
+}
+
+.al-columns {
+    min-width: 0;
+}
+
+.al-narratives {
+    min-width: 0;
+}
+
+.al-article {
+    padding: 0 0 24px;
+    margin: 0 0 24px;
+    border-bottom: 1px solid var(--al-rule);
+}
+
+.al-article:last-child {
+    margin-bottom: 0;
+}
+
+.al-article h3 {
+    font-size: 1.55rem;
+    margin-bottom: .3em;
+    color: var(--al-maroon);
+}
+
+.al-article p {
+    font-size: .95rem;
+    line-height: 1.65;
+}
+
+.al-article .al-distinction {
+    font: italic 1.1rem/1.4 var(--serif);
+    margin-bottom: 3px;
+}
+
+.al-article .al-meta {
+    color: #59666d;
+    font-size: .83rem;
+    margin-bottom: 14px;
+}
+
+.al-resource {
+    display: inline-block;
+    color: var(--al-maroon);
+    border: 1px solid var(--al-maroon);
+    border-radius: 4px;
+    padding: 6px 12px;
+    text-decoration: none;
+    font-size: .85rem;
+}
+
+.al-resource:hover {
+    background: var(--al-maroon);
+    color: white;
+}
+
+.al-presentations {
+    min-width: 0;
+    margin-top: 28px;
+}
+
+.al-presentations h3 {
+    font-size: 1.55rem;
+}
+
+.al-timeline-group {
+    margin-bottom: 30px;
+}
+
+.al-timeline-group h4 {
+    font: italic 1.16rem/1.4 var(--serif);
+    color: var(--al-maroon);
+    margin: 0 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.al-timeline-group h4::after {
+    content: "";
+    height: 1px;
+    background: var(--al-rule);
+    flex: 1;
+}
+
+.al-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.al-timeline li {
+    display: grid;
+    grid-template-columns: 66px 20px minmax(0, 1fr);
+    column-gap: 8px;
+    position: relative;
+    align-items: start;
+    padding-bottom: 16px;
+}
+
+.al-timeline li:last-child {
+    padding-bottom: 0;
+}
+
+.al-year {
+    display: block;
+    text-align: center;
+    font: 600 .85rem/1.4 var(--serif);
+    color: var(--al-maroon);
+    background: var(--al-rose);
+    border-radius: 7px;
+    padding: 4px 3px;
+}
+
+.al-marker {
+    position: relative;
+    align-self: stretch;
+    min-height: 20px;
+}
+
+.al-marker::before {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    width: 1px;
+    bottom: -25px;
+    background: var(--al-maroon);
+}
+
+.al-timeline li:last-child .al-marker::before {
+    display: none;
+}
+
+.al-marker::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 5px;
+    width: 9px;
+    height: 9px;
+    transform: rotate(45deg);
+    background: var(--al-maroon);
+}
+
+.al-event strong {
+    display: block;
+    font: 600 1rem/1.35 var(--serif);
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+.al-event span {
+    display: block;
+    font-size: .81rem;
+    line-height: 1.45;
+    color: var(--body);
+    margin-top: 3px;
+}
+
+.al-bullets {
+    padding-left: 1.2em;
+    font-size: .94rem;
+}
+
+.al-bullets li::marker {
+    color: var(--al-maroon);
+}
+
+/* Desktop exchange layout. */
+
+@media (min-width: 1200px) {
+
+    .al-exchange {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        gap: 26px;
+    }
+
+    .al-exchange .al-presentations {
+        border-left: 1px solid var(--al-rule);
+        padding-left: 24px;
+        margin-top: 0;
+    }
+}
+
+/* Tablet layout. */
+
+@media (max-width: 900px) {
+
+    .al-page .al-layout {
+        grid-template-columns: 185px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .al-content {
+        padding-left: 20px;
+    }
+}
+
+/* Mobile layout. */
+
+@media (max-width: 650px) {
+
+    .al-page .al-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .al-page .al-tabs {
+        flex-direction: row;
+        position: static;
+        overflow-x: auto;
+        padding: 4px 4px 10px;
+    }
+
+    .al-tabs a {
+        flex: none;
+    }
+
+    .al-content {
+        border-left: 0;
+        padding-left: 0;
+    }
+}
+
+/* ==========================================
+   FOUR-STAGE TEACHING DIAGRAM
+   ========================================== */
+
+.al-page .al-teaching-approach {
+    margin: 24px 0 0;
+    padding: 8px 0 20px;
+    border: none;
+}
+
+.al-page .al-teaching-approach h3 {
+    margin: 0 0 6px;
+    font-size: 1.65rem;
+    color: #203649;
+}
+
+.al-page .al-teaching-subtitle {
+    font-family: var(--serif, Georgia, serif);
+    font-style: italic;
+    color: #475460;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0 0 30px;
+}
+
+/* Horizontal four-stage layout. */
+
+.al-page ol.al-teaching-flow {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 30px 0 10px;
+}
+
+/* Connecting line. */
+
+.al-page .al-teaching-flow::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 12.5%;
+    right: 12.5%;
+    height: 1px;
+    background: var(--maroon);
+}
+
+/* Individual stages. */
+
+.al-page .al-teaching-flow > li.al-teaching-step {
+    position: relative;
+    display: block;
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.al-page .al-teaching-step::marker {
+    content: "";
+}
+
+/* Numbered circles. */
+
+.al-page .al-step-number {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 16px;
+    border: 1.5px solid #762d3b;
+    border-radius: 50%;
+    background: var(--paper, #faf9f6);
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--maroon);
+}
+
+/* Stage headings. */
+
+.al-page .al-teaching-step h4 {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #203649;
+    margin: 0 0 8px;
+    line-height: 1.3;
+}
+
+/* Stage descriptions. */
+
+.al-page .al-teaching-step p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #475460;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================
+   MOBILE LAYOUT
+   ========================================== */
+
+@media (max-width: 760px) {
+
+    .al-page ol.al-teaching-flow {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .al-page .al-teaching-flow::before {
+        display: none;
+    }
+
+    .al-page .al-teaching-flow > li.al-teaching-step {
+        display: grid;
+        grid-template-columns: 50px minmax(0, 1fr);
+        column-gap: 18px;
+        text-align: left;
+        align-items: start;
+    }
+
+    .al-page .al-teaching-step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 25px;
+        bottom: -49px;
+        left: 25px;
+        width: 1px;
+        background: var(--maroon);
+    }
+
+    .al-page .al-step-number {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        margin: 0;
+    }
+
+    .al-page .al-teaching-step h4 {
+        grid-column: 2;
+        margin: 2px 0 5px;
+    }
+
+    .al-page .al-teaching-step p {
+        grid-column: 2;
+    }
+}
+
+/* ==========================================
+   MOBILE — TWO-COLUMN ACADEMIC LIFE TABS
+   ========================================== */
+
+@media (max-width: 650px) {
+
+    .al-page .al-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+
+        width: 100%;
+        padding: 4px 0 12px;
+        margin: 0;
+
+        overflow: visible;
+        position: static;
+    }
+
+    .al-page .al-tabs a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        min-width: 0;
+        min-height: 48px;
+        box-sizing: border-box;
+
+        padding: 10px 8px;
+        font-size: 0.9rem;
+        line-height: 1.3;
+
+        text-align: center;
+        white-space: normal;
+    }
+
+    .al-page .al-tabs a span {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .al-page .al-tabs a,
+    .al-page .al-tabs a[aria-selected="true"] {
+        font-weight: 400;
+        font-size: clamp(0.72rem, 3.4vw, 0.9rem);
+        white-space: nowrap;
+        min-height: 48px;
+        padding: 10px 6px;
+    }
+}
+
+/* Compact single-line Academic Life heading */
+
+.al-page .page-intro .al-page-heading {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--al-maroon);
+    margin: 0;
+}
+
+.al-page-heading span {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--ink, #203649);
+    margin-left: 6px;
+}
+
+.al-page .page-intro {
+    padding-bottom: 24px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+
+    .al-page .page-intro .al-page-heading {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    .al-page-heading span {
+        display: block;
+        font-size: 1.1rem;
+        margin: 4px 0 0;
+    }
+}

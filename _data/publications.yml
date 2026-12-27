@@ -1,0 +1,84 @@
+[
+  {
+    "title": "The Ellis and Baldwin test of the Cosmic Dipole: Exploring the impact of multiple flux density cuts",
+    "authors": "V. Mittal, G. F. Lewis",
+    "venue": "Journal of Cosmology and Astroparticle Physics (JCAP) · 2026",
+    "arxiv": "2605.27520",
+    "doi": "10.1088/1475-7516/2026/07/081",
+    "category": "First-author research",
+    "selected": true
+  },
+  {
+    "title": "Cosmic multipoles in galaxy surveys – II. Comparing different methods in assessing the cosmic dipole",
+    "authors": "V. Mittal, O. T. Oayda, G. F. Lewis",
+    "venue": "The Open Journal of Astrophysics (OJAp) · 2025",
+    "arxiv": "2509.20651",
+    "doi": "10.33232/001c.144907",
+    "category": "First-author research",
+    "selected": true
+  },
+  {
+    "title": "The Cosmic Dipole in the Quaia Sample of Quasars: A Bayesian Analysis",
+    "authors": "V. Mittal, O. T. Oayda, G. F. Lewis",
+    "venue": "Monthly Notices of the Royal Astronomical Society (MNRAS) · 2023",
+    "arxiv": "2311.14938",
+    "doi": "10.1093/mnras/stad3706",
+    "category": "First-author research",
+    "selected": true
+  },
+  {
+    "title": "Dipoling into ISW Effect: Quaia’s ISW excess is sensitive to Cosmic Dipole",
+    "authors": "V. Mittal, G. F. Lewis",
+    "venue": "Submitted / In Review",
+    "arxiv": "",
+    "doi": "",
+    "category": "First-author research",
+    "selected": false,
+    "status": "in-review"
+  },
+  {
+    "title": "Cosmic multipoles in galaxy surveys – I. How inferences depend on source counts and masks",
+    "authors": "O. T. Oayda, V. Mittal, G. F. Lewis",
+    "venue": "Monthly Notices of the Royal Astronomical Society (MNRAS) · 2024",
+    "arxiv": "2412.12600",
+    "doi": "10.1093/mnras/stae2776",
+    "category": "Collaborative research",
+    "selected": false
+  },
+  {
+    "title": "A Bayesian approach to the cosmic dipole in radio galaxies: joint analysis of NVSS & RACS",
+    "authors": "O. T. Oayda, V. Mittal, G. F. Lewis, T. Murphy",
+    "venue": "Monthly Notices of the Royal Astronomical Society (MNRAS) · 2024",
+    "arxiv": "2406.01871",
+    "doi": "10.1093/mnras/stae1399",
+    "category": "Collaborative research",
+    "selected": false
+  },
+  {
+    "title": "The Cosmic Radio Dipole and Observer Effects in SKA all-sky surveys",
+    "authors": "D. Bertacca, L. Böhme et al. (including V. Mittal)",
+    "venue": "Advancing Astrophysics with the SKA II · 2026",
+    "arxiv": "2610.17022",
+    "doi": "",
+    "category": "Community contributions",
+    "selected": false
+  },
+  {
+    "title": "CosmoVerse Data Challenge: How TRGB Analysis Choices Shape the Inferred Hubble Constant",
+    "authors": "S. Li, E. Valentino et al. (analysis contributors include V. Mittal)",
+    "venue": "CosmoVerse community paper · 2026",
+    "arxiv": "2611.05468",
+    "doi": "",
+    "category": "Community contributions",
+    "selected": false
+  },
+  {
+    "title": "Low Scientific Research Output in India: A Critical Analysis of NEP, 2020 Regarding Scientific Research",
+    "authors": "V. Mittal",
+    "venue": "RJSLS · 2020",
+    "arxiv": "",
+    "doi": "",
+    "category": "Community contributions",
+    "selected": false
+  }
+]

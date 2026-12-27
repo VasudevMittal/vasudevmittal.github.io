@@ -1,0 +1,44 @@
+
+{% assign p = include.paper %}
+
+<article class="pub-row">
+    <div class="pub-details">
+        <h3>
+            {{ p.title | escape }}
+        </h3>
+
+        <p>
+            {{ p.authors | escape | replace: 'V. Mittal', '<strong>V. Mittal</strong>' }}
+        </p>
+
+        <p class="pub-venue">
+            {{ p.venue | escape }}
+        </p>
+    </div>
+
+    <div class="pub-actions">
+        {% if p.arxiv and p.arxiv != '' %}
+            <a
+                href="https://arxiv.org/abs/{{ p.arxiv }}"
+                aria-label="arXiv: {{ p.title | escape }}"
+            >
+                arXiv ↗
+            </a>
+        {% endif %}
+
+        {% if p.doi and p.doi != '' %}
+            <a
+                href="https://doi.org/{{ p.doi }}"
+                aria-label="DOI: {{ p.title | escape }}"
+            >
+                DOI ↗
+            </a>
+        {% endif %}
+
+        {% if p.pdf and p.pdf != '' %}
+            <a href="{{ p.pdf }}">
+                PDF ↗
+            </a>
+        {% endif %}
+    </div>
+</article>

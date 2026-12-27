@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <defs>
+        <clipPath id="frame">
+            <rect width="64" height="64" rx="6"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#frame)">
+        <rect width="64" height="64" fill="#203649"/>
+
+        <path d="M64 0 V64 H0 Z" fill="#762D3B"/>
+
+        <text x="32" y="41"
+              font-family="Georgia, serif"
+              font-size="29"
+              text-anchor="middle"
+              fill="#FAF9F6">VM</text>
+    </g>
+
+</svg>

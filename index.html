@@ -1,0 +1,236 @@
+---
+layout: default
+title: Home
+permalink: /
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=clean1">
+
+<section class="home-introduction">
+
+    <!-- Academic identity -->
+
+    <div class="home-identity">
+
+        <!-- Portrait placeholder -->
+
+        <div class="home-portrait">
+            <span class="home-portrait-placeholder">
+                Portrait
+            </span>
+
+            <img
+                src="{{ '/assets/images/portrait.jpg' | relative_url }}"
+                alt="Portrait of Vasudev Mittal"
+                onerror="this.hidden=true">
+        </div>
+
+        <h1>Vasudev Mittal</h1>
+
+        <p class="home-position">
+            Physics Foundation Scholar &amp; <br> PhD Candidate
+        </p>
+
+        <p class="home-affiliation">
+            Sydney Institute for Astronomy<br>
+            University of Sydney
+        </p>
+
+    </div>
+
+    <!-- Scientific identity -->
+
+    <div class="home-scientific-intro">
+
+        <p style="text-align: justify;">
+            My research focuses on
+            <strong>Testing the Cosmological Principle</strong>,
+            particularly the assumption that the Universe is
+            statistically isotropic on sufficiently large scales.
+            I use the cosmic dipole as an observational probe of
+            isotropy, combining large-scale astronomical surveys
+            with Bayesian inference to obtain robust dipole
+            measurements and understand the statistical and
+            observational factors that influence them.
+        </p>
+
+        <p style="text-align: justify;">
+            A central aspect of my work is developing statistical
+            frameworks that incorporate complementary source and
+            survey information, including source flux densities
+            and selection effects, into dipole inference.
+            I also investigate the sensitivity of cosmological
+            two-point statistics to the cosmic dipole. More broadly,
+            I am interested in the interplay between astronomical
+            observations, statistical methodology and the
+            foundational assumptions of modern cosmology.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section split">
+
+    <div>
+
+        <h3 class="home-subheading">Academic Background</h3>
+
+        <p style="text-align: justify;">
+            I am pursuing my PhD under Prof. Geraint Lewis at the University
+            of Sydney. Before Sydney, I completed an integrated Bachelor's
+            and Master's degree in Physics, with a minor in Astronomy,
+            at IISER Mohali. My research experience includes appointments
+            at Bielefeld University and TIFR.
+        </p>
+
+    </div>
+
+    <div>
+
+        <h3 class="home-subheading">Selected Academic Highlights</h3>
+
+        <p>
+            2026 · CosmoVerse School, Presentation runner-up<br>
+            2025 · MaxEnt, Best Presentation Award<br>
+            2024 · Lindau Nobel Laureate Meeting, Young Scientist<br>
+
+        </p>
+
+        <a href="{{ '/academic-life/' | relative_url }}">
+            Beyond research →
+        </a>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="section-head">
+
+        <h2 class="home-research-heading">Research programme</h2>
+
+        <a href="{{ '/research/' | relative_url }}">
+            Research overview →
+        </a>
+
+    </div>
+
+    <div class="home-research-flow">
+
+        <!-- Measure -->
+
+        <article class="home-research-stage">
+
+            <div class="home-research-image">
+                <img
+                    src="{{ '/assets/images/research/measure.png' | relative_url }}"
+                    alt="Cosmic dipole measurements"
+                    loading="lazy"
+                    onerror="this.hidden=true">
+            </div>
+
+            <div class="home-research-marker"></div>
+
+            <h3>Measure</h3>
+
+            <p>Cosmic dipole measurements</p>
+
+        </article>
+
+        <!-- Extend -->
+
+        <article class="home-research-stage">
+
+            <div class="home-research-image">
+                <img
+                    src="{{ '/assets/images/research/extend.png' | relative_url }}"
+                    alt="Incorporating complementary source and survey information"
+                    loading="lazy"
+                    onerror="this.hidden=true">
+            </div>
+
+            <div class="home-research-marker"></div>
+
+            <h3>Extend</h3>
+
+            <p>Flux-informed dipole inference</p>
+
+        </article>
+
+        <!-- Connect -->
+
+        <article class="home-research-stage">
+
+            <div class="home-research-image">
+                <img
+                    src="{{ '/assets/images/research/connect.png' | relative_url }}"
+                    alt="Cosmic dipole and cosmological two-point statistics"
+                    loading="lazy"
+                    onerror="this.hidden=true">
+            </div>
+
+            <div class="home-research-marker"></div>
+
+            <h3>Connect</h3>
+
+            <p>Dipole and two-point statistics</p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section class="section home-selected-publications">
+
+    <div class="section-head">
+
+        <h2 class="home-research-heading">
+            Selected publications
+        </h2>
+
+        <a class="home-all-publications"
+        href="{{ '/publications/' | relative_url }}">
+            All publications →
+        </a>
+    </div>
+
+    <div class="home-publication-list">
+
+        {% assign selected_papers = site.data.publications
+            | where: "selected", true %}
+
+        {% for paper in selected_papers %}
+
+        <article class="home-paper">
+
+            <div class="home-paper-content">
+
+                <h3 class="home-paper-title">
+                    {{ paper.title | escape }}
+                </h3>
+
+                <p class="home-paper-authors">
+                    {{ paper.authors | escape
+                    | replace: "V. Mittal", "<strong>V. Mittal</strong>" }}
+                </p>
+
+                <div class="home-paper-footer">
+
+                    <span class="home-paper-venue">
+                        {{ paper.venue | escape }}
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>

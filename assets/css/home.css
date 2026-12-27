@@ -1,0 +1,617 @@
+/* ==========================================
+   HOMEPAGE — SELECTED PUBLICATIONS
+   Curated journal-style panels
+   ========================================== */
+
+/* Section heading */
+
+.home-research-heading {
+    color: var(--accent, #99482f);
+}
+
+.home-subheading {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1.3rem;
+    line-height: 1.35;
+    color: var(--accent, #99482f);
+    margin: 0 0 16px;
+}
+
+.home-all-publications {
+    font-size: 0.88rem;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.home-all-publications:hover {
+    text-decoration: underline;
+}
+
+/* Short terracotta spine */
+
+.home-paper::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    width: 2px;
+    height: 28px;
+    background: var(--home-paper-accent);
+}
+
+.home-paper-content {
+    min-width: 0;
+}
+
+/* Publication title */
+
+.home-paper .home-paper-title {
+    font-family: var(--serif, Georgia, serif);
+    font-size: var(--home-paper-title-size);
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--body, #475460);
+    margin: 0 0 8px;
+}
+
+/* Author list */
+
+.home-paper .home-paper-authors {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--body, #475460);
+    margin: 0 0 8px;
+}
+
+.home-paper-authors strong {
+    color: var(--ink, #203649);
+    font-weight: 600;
+}
+
+/* Journal information and resource links */
+
+.home-paper-footer {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.home-paper-venue {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 0.92rem;
+    font-style: italic;
+    color: var(--body, #475460);
+}
+
+/* ==========================================
+   RESPONSIVE LAYOUT
+   ========================================== */
+
+.home-paper {
+    position: relative;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 10px 24px 10px 38px;
+    margin: 0;
+    background: transparent;
+    border-bottom: none;
+}
+
+@media (max-width: 650px) {
+
+    .home-paper {
+        padding: 16px 16px 16px 30px;
+    }
+
+    .home-paper::before {
+        left: 12px;
+        top: 18px;
+        height: 24px;
+        width: 2px;
+    }
+
+    .home-paper .home-paper-title {
+        font-size: 1.05rem;
+    }
+
+    .home-paper-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+/* ==========================================
+   HOMEPAGE — CONNECTED RESEARCH NARRATIVE
+   Measure · Extend · Connect
+   ========================================== */
+
+/* Individual research stage */
+
+.home-research-stage {
+    position: relative;
+    min-width: 0;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+/* Scientific figure containers */
+
+/* Temporary placeholder */
+
+.home-research-image::before {
+    content: "Research figure";
+    position: absolute;
+
+    font-family: var(--serif, Georgia, serif);
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #7d827f;
+}
+
+/* Actual scientific figures */
+
+.home-research-image img {
+    position: relative;
+    z-index: 1;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    background: var(--flow-image-background);
+}
+
+.home-research-image img[hidden] {
+    display: none;
+}
+
+/* ==========================================
+   CONNECTING LINE AND MARKERS
+   ========================================== */
+
+.home-research-marker {
+    position: relative;
+
+    width: 9px;
+    height: 9px;
+    margin: 24px auto 16px;
+
+    border-radius: 50%;
+    background: var(--flow-accent);
+}
+
+/* Connect each marker to the next */
+
+.home-research-stage:not(:last-child)
+.home-research-marker::after {
+    content: "";
+    position: absolute;
+
+    top: 50%;
+    left: 100%;
+
+    width: calc(
+        (100cqw - 2 * var(--flow-gap)) / 3
+        + var(--flow-gap) - 9px
+    );
+
+    height: 1px;
+    background: var(--flow-line);
+    transform: translateY(-50%);
+}
+
+/* Establish width reference for connecting line */
+
+.home-research-flow {
+    --flow-accent: #b76b50;
+    --flow-line: #c9a18d;
+    --flow-image-background: #f0ede6;
+    --flow-gap: 28px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--flow-gap);
+
+    margin: 28px 0 36px;
+    container-type: inline-size;
+}
+
+/* ==========================================
+   RESEARCH LABELS
+   ========================================== */
+
+.home-research-stage h3 {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1.45rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--ink, #203649);
+
+    margin: 0 0 6px;
+}
+
+.home-research-stage p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--body, #475460);
+
+    margin: 0;
+}
+
+/* ==========================================
+   RESPONSIVE LAYOUT
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .home-research-flow {
+        --flow-gap: 18px;
+    }
+
+    .home-research-stage h3 {
+        font-size: 1.3rem;
+    }
+
+    .home-research-stage p {
+        font-size: 0.88rem;
+    }
+}
+
+.home-research-image {
+    aspect-ratio: 16/10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--flow-image-background);
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (max-width: 650px) {
+
+    .home-research-flow {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .home-research-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .home-research-marker {
+        margin: 16px auto 10px;
+    }
+
+    .home-research-stage:not(:last-child)
+    .home-research-marker::after {
+        display: none;
+    }
+
+    .home-research-stage h3 {
+        font-size: 1.4rem;
+    }
+}
+
+/* ==========================================
+   HOMEPAGE — EDITORIAL INTRODUCTION
+   Portrait, academic identity and research
+   ========================================== */
+
+.home-introduction {
+    display: grid;
+    grid-template-columns: minmax(0, 28fr) minmax(0, 72fr);
+    align-items: center;
+    gap: clamp(24px, 3vw, 44px);
+
+    padding: 36px 0;
+    margin: 0;
+
+    border-bottom: 1px solid var(--line, #d5cfc6);
+}
+
+/* ==========================================
+   LEFT PANEL — ACADEMIC IDENTITY
+   ========================================== */
+
+/* Portrait container */
+
+.home-portrait {
+    position: relative;
+    width: 190px;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+
+    margin: 0 0 20px;
+
+    background: #eae7df;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Visible placeholder */
+
+.home-portrait-placeholder {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--serif, Georgia, serif);
+    font-size: 1rem;
+    font-style: italic;
+    color: #7d827f;
+}
+
+/* Actual photograph */
+
+.home-portrait img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: inherit;
+    background: #eae7df;
+}
+
+.home-portrait img[hidden] {
+    display: none;
+}
+
+/* Name */
+
+.home-identity h1 {
+    font-family: var(--serif, Georgia, serif);
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+
+    color: var(--ink, #203649);
+    margin: 0 0 12px;
+}
+
+/* Position */
+
+.home-identity .home-position {
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.5;
+
+    color: var(--ink, #203649);
+    margin: 0 0 8px;
+}
+
+/* Affiliation */
+
+.home-identity .home-affiliation {
+    font-size: 0.95rem;
+    line-height: 1.6;
+
+    color: var(--body, #475460);
+    margin: 0;
+}
+
+/* Academic profile links */
+
+/* ==========================================
+   RIGHT PANEL — SCIENTIFIC INTRODUCTION
+   ========================================== */
+
+.home-scientific-intro {
+    min-width: 0;
+
+    border-left: 1px solid var(--line, #d5cfc6);
+    padding: 12px 0 12px clamp(24px, 3vw, 44px);
+}
+
+/* Research prose */
+
+.home-scientific-intro p {
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.75;
+    text-align: left;
+
+    color: var(--body, #475460);
+    margin: 0 0 20px;
+}
+
+.home-scientific-intro p:last-child {
+    margin-bottom: 0;
+}
+
+/* Restrained scientific emphasis */
+
+.home-scientific-intro strong {
+    font-weight: 600;
+    color: var(--ink, #203649);
+}
+
+/* ==========================================
+   TABLET
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+    .home-introduction {
+        grid-template-columns: minmax(0, 30fr)
+                               minmax(0, 70fr);
+        gap: 24px;
+        padding: 30px 0;
+    }
+
+    .home-portrait {
+        width: 170px;
+    }
+
+    .home-identity h1 {
+        font-size: 1.8rem;
+    }
+
+    .home-scientific-intro {
+        padding-left: 24px;
+    }
+
+    .home-scientific-intro p {
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+}
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 700px) {
+
+    .home-introduction {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding: 28px 0;
+    }
+
+    .home-identity {
+        text-align: center;
+    }
+
+    .home-portrait {
+        width: 160px;
+        margin: 0 auto 18px;
+    }
+
+    .home-identity h1 {
+        font-size: 2rem;
+    }
+
+    .home-scientific-intro {
+        border-left: none;
+        border-top: 1px solid var(--line, #d5cfc6);
+
+        padding: 24px 0 0;
+    }
+
+    .home-scientific-intro p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .home-scientific-intro p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Compact desktop introduction */
+
+@media (min-width: 701px) {
+
+    .home-introduction {
+        grid-template-columns: minmax(0, 24fr) minmax(0, 76fr);
+        gap: 24px;
+        padding: 24px 0;
+    }
+
+    .home-portrait {
+        width: 160px;
+        margin-bottom: 14px;
+    }
+
+    .home-identity h1 {
+        font-size: 1.85rem;
+        margin-bottom: 8px;
+    }
+
+    .home-identity .home-position {
+        margin-bottom: 5px;
+    }
+
+    .home-scientific-intro {
+        padding-top: 4px;
+        padding-bottom: 4px;
+    }
+
+    .home-scientific-intro p {
+        font-size: 1.15rem;
+        line-height: 1.65;
+        margin-bottom: 14px;
+    }
+
+    .home-scientific-intro p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Compact academic background and highlights */
+
+.section.split {
+    padding-bottom: 35px;
+    margin-bottom: 0;
+}
+
+.section.split p:last-child {
+    margin-bottom: 0;
+}
+
+.section.split > div > a:last-child {
+    margin-bottom: 0;
+}
+
+/* Centre the academic identity panel */
+
+.home-identity {
+    min-width: 0;
+    text-align: center;
+}
+
+.home-portrait {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Respect reduced-motion accessibility preferences */
+
+/* ==========================================
+   SELECTED PUBLICATIONS — INDEPENDENT SECTION
+   ========================================== */
+
+.home-selected-publications .section-head {
+    margin-bottom: 20px;
+}
+
+.home-publication-list {
+    display: grid;
+    gap: 0px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.home-selected-publications {
+    --home-paper-accent: #c9a18d;
+    --home-paper-title-size: 1.1rem;
+
+    margin: 0;
+    padding: 26px 0;
+    background: transparent;
+    border-top: 1px solid var(--line, #d5cfc6);
+}

@@ -1,0 +1,88 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+
+<link
+    rel="stylesheet"
+    href="{{ '/assets/css/publications.css' | relative_url }}?v=clean1"
+>
+
+<script
+    defer
+    src="{{ '/assets/js/publications.js' | relative_url }}"
+></script>
+
+<header class="page-intro">
+    <h1 class="pub-page-heading">
+        Publications:
+        <span>Research contributions, collaborations and community publications.</span>
+    </h1>
+</header>
+
+<div class="pub-page" id="publication-tabs">
+
+    {% assign labels = 'First Author|Collaborative|Community Papers' | split: '|' %}
+
+    {% assign categories = 'First-author research|Collaborative research|Community contributions' | split: '|' %}
+
+
+    <div
+        class="pub-tabs"
+        aria-label="Publication categories"
+    >
+
+        {% for label in labels %}
+
+        <button
+            type="button"
+            id="pub-tab-{{ forloop.index }}"
+            aria-controls="pub-panel-{{ forloop.index }}"
+        >
+            {{ label }}
+        </button>
+
+        {% endfor %}
+
+    </div>
+
+    {% for category in categories %}
+
+    <section
+        class="pub-panel"
+        id="pub-panel-{{ forloop.index }}"
+        aria-labelledby="pub-tab-{{ forloop.index }}"
+    >
+
+        {% assign papers = site.data.publications | where: 'category', category %}
+
+        {% assign published = papers | where_exp: 'paper', "paper.status != 'in-review'" %}
+
+        {% assign submitted = papers | where: 'status', 'in-review' %}
+
+        {% for paper in published %}
+
+            {% include publication-tab-row.html paper=paper %}
+
+        {% endfor %}
+
+        {% if submitted.size > 0 %}
+
+        <h3 class="pub-subheading">
+            Submitted / In Review
+        </h3>
+
+            {% for paper in submitted %}
+
+                {% include publication-tab-row.html paper=paper %}
+
+            {% endfor %}
+
+        {% endif %}
+
+    </section>
+
+    {% endfor %}
+
+</div>

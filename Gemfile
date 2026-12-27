@@ -1,0 +1,7 @@
+source "https://rubygems.org"
+gem "jekyll", "~> 4.3.0"
+gem "webrick"
+gem "bigdecimal"
+gem "csv"
+gem "logger"
+gem "base64"

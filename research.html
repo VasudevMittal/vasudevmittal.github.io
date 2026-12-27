@@ -1,0 +1,413 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=clean1">
+<script src="{{ '/assets/js/research.js' | relative_url }}?v=1" defer></script>
+
+<div class="research-page">
+
+    <section class="research-opening">
+
+        <!-- Cosmological Principle -->
+
+        <div class="research-principle">
+
+            <p>
+                The Cosmological Principle posits that the Universe is statistically<br class="principle-break">
+                homogeneous and isotropic on sufficiently large scales.
+            </p>
+
+        </div>
+
+        <!-- Research motivation -->
+
+        <div class="research-motivation">
+
+            <p>
+                My research concerns testing the Cosmological
+                Principle (CP), with the aim of moving it from an
+                <em>a priori</em> assumption towards an
+                <em>a posteriori</em>, empirically established
+                principle rooted in robust astronomical evidence.
+                To this end, I confront predictions informed by
+                the CP with observations of the large-scale
+                structure of the Universe, drawing on astronomical
+                surveys spanning wavelengths from radio to optical.
+                My current focus is on investigating statistical
+                isotropy through the Ellis–Baldwin test of the
+                cosmic dipole.
+            </p>
+
+        </div>
+
+        <!-- Cosmic dipole tension -->
+
+        <div class="research-background">
+
+            <figure class="research-figure research-float-right">
+
+                <img
+                    src="{{ '/assets/images/research/dipole-concept.png' | relative_url }}"
+                    alt="Schematic illustration of the physical motivation for the Ellis–Baldwin test.">
+
+                <figcaption>
+                    Physical motivation for the Ellis–Baldwin test.
+                    The observer's motion inferred from the CMB
+                    dipole predicts a corresponding kinematic
+                    dipole in astronomical source counts.
+                </figcaption>
+
+            </figure>
+
+            <p>
+                <strong class="research-run-in">
+                    Cosmic dipole tension:
+                </strong>
+                Under the standard cosmological picture, the
+                CMB temperature dipole is attributed predominantly
+                to the observer's motion relative to the cosmic
+                rest frame. Through relativistic aberration and
+                Doppler boosting, this motion should also induce
+                a predictable dipolar modulation in the number
+                counts of distant astronomical sources. However,
+                several studies have reported a matter dipole
+                exceeding its kinematic expectation, with some
+                reporting discrepancies exceeding 5σ.
+                The question, therefore, is whether this discrepancy
+                points towards a limitation of our cosmological
+                assumptions, or whether it can be understood
+                through limitations in statistical inference,
+                unaccounted-for observational systematics or
+                underlying modelling assumptions.
+            </p>
+
+            <div class="research-references">
+
+                <span>Further reading:</span>
+
+                <a href="https://doi.org/10.1103/9ygx-z2yq"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Physical Review ↗
+                </a>
+
+                <span class="research-reference-separator">·</span>
+
+                <a href="https://doi.org/10.1016/j.aop.2022.169159"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Annals of Physics ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Transition to research contributions -->
+
+        <div class="research-transition">
+
+            <p>
+                To investigate this question, I pursue a
+                three-pronged approach:
+                <strong>Measure, Extend and Connect.</strong>
+                These interconnected directions encompass
+                observational measurements of the cosmic dipole,
+                methodological extensions to the Ellis–Baldwin
+                test, and investigations into its implications
+                for cosmological two-point statistics.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+        RESEARCH THEME SELECTOR
+        ===================================== -->
+
+    <div class="research-selector" data-active="0">
+
+        <div class="research-track" aria-hidden="true">
+            <div class="research-slider"></div>
+        </div>
+        <p class="research-selector-hint">
+            Select a research theme to explore.
+        </p>
+        <div class="research-selector-options"
+            role="tablist"
+            aria-label="Research themes">
+
+            <button type="button"
+                    id="tab-measure"
+                    role="tab"
+                    aria-controls="measure"
+                    aria-selected="true"
+                    data-theme="measure">
+                <span class="research-dot"></span>
+                <span class="research-label">Measure</span>
+            </button>
+
+            <button type="button"
+                    id="tab-extend"
+                    role="tab"
+                    aria-controls="extend"
+                    aria-selected="false"
+                    tabindex="-1"
+                    data-theme="extend">
+                <span class="research-dot"></span>
+                <span class="research-label">Extend</span>
+            </button>
+
+            <button type="button"
+                    id="tab-connect"
+                    role="tab"
+                    aria-controls="connect"
+                    aria-selected="false"
+                    tabindex="-1"
+                    data-theme="connect">
+                <span class="research-dot"></span>
+                <span class="research-label">Connect</span>
+            </button>
+
+        </div>
+
+    </div>
+
+<!-- =====================================
+     MEASURE
+     ===================================== -->
+
+    <section class="research-theme"
+         id="measure"
+         role="tabpanel"
+         aria-labelledby="tab-measure"
+         tabindex="0">
+
+        <h2 class="research-theme-heading">
+            Measure
+            <span class="research-theme-subtitle">
+                — Cosmic dipole measurements
+            </span>
+        </h2>
+
+        <div class="research-theme-body">
+
+            <!-- Statistical methodology -->
+
+            <p>
+                I employ Bayesian statistics to infer the cosmic dipole
+                from all-sky astronomical surveys. Historically, dipole
+                measurements have relied predominantly on frequentist
+                estimators, which can suffer from biases arising from
+                observational noise, incomplete sky coverage and survey
+                systematics. Quantifying these biases is particularly
+                challenging when the factors influencing the observed
+                source distribution are not fully understood.
+                Bayesian inference offers a principled framework for
+                incorporating such effects directly into the analysis,
+                reducing reliance on post-hoc bias corrections.
+                It also facilitates joint analyses of astronomical
+                catalogues spanning different wavelengths and allows
+                for direct comparison of competing hypotheses, rather
+                than relying solely on the rejection of a null hypothesis.
+                A systematic comparison of these statistical approaches,
+                highlighting their respective strengths and limitations,
+                is presented in
+                <a href="https://doi.org/10.33232/001c.144907"
+                target="_blank"
+                rel="noopener noreferrer">Cosmic Multipoles in Galaxy Surveys II</a>,
+                on which I was the lead author.
+            </p>
+
+            <!-- Quaia scientific figure -->
+
+            <figure class="research-figure research-float-left">
+
+                <img
+                    src="{{ '/assets/images/research/quaia-dipole.png' | relative_url }}"
+                    alt="Posterior constraints on the Quaia cosmic dipole amplitude and direction for Galactic plane masks of 30, 35 and 40 degrees."
+                    loading="lazy">
+
+                <figcaption>
+                    Posterior constraints on the amplitude and direction
+                    of the cosmic dipole inferred from the Quaia quasar
+                    catalogue. Green, blue and orange contours correspond
+                    to Galactic plane masks of 30°, 35° and 40°,
+                    respectively. The black star marks the CMB dipole
+                    direction, with the expected kinematic number-count
+                    dipole amplitude indicated in black.
+                </figcaption>
+
+            </figure>
+
+            <!-- Optical dipole measurements -->
+
+            <p>
+                I extended the Ellis–Baldwin test to optical wavelengths
+                through the first measurement of the cosmic dipole in
+                the optical regime, using the Quaia catalogue of quasars.
+                A crucial aspect of this analysis was accounting for the
+                survey selection function to mitigate the effects of
+                Galactic dust extinction, Gaia's scanning strategy and
+                source crowding, particularly where the latter leads to
+                confusion between stars and quasars. Our analysis
+                recovered a dipole broadly aligned with the CMB dipole,
+                with a preferred amplitude exceeding its kinematic
+                expectation. The inferred amplitude was, however,
+                sensitive to the extent of Galactic plane masking,
+                with more conservative masks yielding results consistent
+                with the kinematic expectation within uncertainties.
+                These results are presented in
+                <a href="https://doi.org/10.1093/mnras/stad3706"
+                target="_blank"
+                rel="noopener noreferrer">The Cosmic Dipole in the Quaia Sample of Quasars</a>.
+                I led this study, and an updated measurement is
+                currently under review.
+            </p>
+
+            <!-- Joint radio dipole measurements -->
+
+            <p>
+                At radio wavelengths, we performed the first Bayesian
+                measurement of the cosmic dipole using the NRAO VLA
+                Sky Survey (NVSS) and the Rapid ASKAP Continuum Survey
+                (RACS). Our joint analysis recovered a common dipole
+                direction consistent with that of the CMB dipole, with
+                excess amplitudes in both catalogues relative to their
+                kinematic expectations. We investigated the contribution
+                of local structure by spatially cross-matching the
+                catalogues with nearby astronomical sources.
+                The excess persisted after removing these sources,
+                suggesting that local structure alone cannot explain
+                the discrepancy. I was the second author of this study,
+                published as
+                <a href="https://doi.org/10.1093/mnras/stae1399"
+                target="_blank"
+                rel="noopener noreferrer">A Bayesian Approach to the Cosmic Dipole in Radio Galaxy Surveys</a>.
+            </p>
+
+        </div>
+
+    </section>
+
+<!-- =====================================
+     EXTEND
+     ===================================== -->
+
+    <section class="research-theme"
+            id="extend"
+            role="tabpanel"
+            aria-labelledby="tab-extend"
+            tabindex="0">
+
+        <h2 class="research-theme-heading">
+            Extending the Ellis–Baldwin test through source flux information
+        </h2>
+
+        <div class="research-theme-body">
+
+            <p>
+                The conventional Ellis–Baldwin test relies on the number
+                counts of astronomical sources above a given flux density
+                threshold, without explicitly utilising the flux information
+                of individual sources beyond their inclusion in the sample.
+                In my work, I investigate whether retaining this additional
+                information can improve our ability to distinguish between
+                competing cosmological hypotheses. To this end, I developed
+                a Bayesian framework in which an astronomical catalogue
+                is partitioned into disjoint flux density bins and the
+                number counts in these bins are analysed jointly.
+                The accompanying animation illustrates this approach:
+                starting from the conventional Ellis–Baldwin analysis,
+                an additional flux density cut is introduced and
+                progressively varied, while the Bayesian evidence favouring
+                a dipole over a monopole is evaluated through a joint
+                analysis of the resulting source populations.
+                We find that an appropriate choice of flux density cuts
+                can substantially strengthen the evidence for a dipole,
+                without requiring additional astronomical observations.
+                This demonstrates the potential of extracting complementary
+                information from existing catalogues while retaining the
+                simplicity of a number-count analysis.
+                These results are presented in
+                <a href="https://doi.org/10.1088/1475-7516/2026/07/081"
+                target="_blank"
+                rel="noopener noreferrer">The Ellis and Baldwin test of the Cosmic Dipole: Exploring the impact of multiple flux density cuts</a>,
+                on which I was the lead author.
+            </p>
+
+            <!-- Flux density cut animation -->
+
+            <figure class="research-figure research-animation">
+
+                <video style="display: block; width: 100%; max-width: 100%; height: auto;"
+                    controls
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata">
+
+                    <source
+                        src="{{ '/assets/videos/flux-cut-animation.mp4' | relative_url }}"
+                        type="video/mp4">
+
+                    Your browser does not support embedded videos.
+
+                </video>
+
+                <figcaption>
+                    The impact of incorporating source flux information
+                    into cosmic dipole inference.
+                    <strong>Left:</strong> the source flux density
+                    distribution, with the catalogue's flux limit (grey)
+                    and the additional flux density cut (purple).
+                    <strong>Right:</strong> the logarithmic Bayes factor
+                    favouring a dipole over a monopole as a function of
+                    the additional flux density cut.
+                    The initial point corresponds to the conventional
+                    Ellis–Baldwin analysis, while subsequent points
+                    represent joint analyses of two disjoint flux
+                    density bins. The vertical axis is shifted such
+                    that the log Bayes factor for the conventional
+                    Ellis–Baldwin analysis is set to zero.
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </section>
+
+    <section class="research-theme"
+         id="connect"
+         role="tabpanel"
+         aria-labelledby="tab-connect"
+         tabindex="0">
+
+        <h2 class="research-theme-heading">
+            The cosmic dipole and cosmological two-point statistics
+        </h2>
+
+        <div class="research-theme-body">
+
+            <p>
+                Beyond measuring the cosmic dipole itself,
+                I investigate its implications for cosmological
+                two-point statistics, with a particular focus
+                on galaxy clustering and the integrated
+                Sachs–Wolfe (ISW) effect.
+            </p>
+
+            <p class="research-coming-soon">
+                This work is currently under review.
+                A detailed description will be available soon.
+            </p>
+
+        </div>
+
+    </section>
+
+</div>

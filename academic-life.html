@@ -1,0 +1,200 @@
+---
+layout: default
+title: Academic Life
+permalink: /academic-life/
+---
+
+<link
+    rel="stylesheet"
+    href="{{ '/assets/css/academic-life.css' | relative_url }}?v=clean1"
+>
+
+<div class="al-page">
+
+    <header class="page-intro">
+        <h1 class="al-page-heading">
+            Beyond Research:
+            <span>Conversations, collaborations and experiences in science.</span>
+        </h1>
+    </header>
+
+    <div class="life-layout al-layout" data-tabs>
+
+        <div
+            class="tab-list al-tabs"
+            aria-label="Academic life sections"
+            aria-orientation="vertical"
+        >
+            {% for tab in site.data.life %}
+
+            <a
+                href="#{{ tab.id }}"
+                data-tab="{{ tab.id }}"
+            >
+                <span>{{ tab.title | escape }}</span>
+            </a>
+
+            {% endfor %}
+        </div>
+
+        <div class="tab-content al-content">
+
+            {% for tab in site.data.life %}
+
+            <section
+                id="{{ tab.id }}"
+                data-panel
+            >
+
+                <header class="al-panel-header">
+
+                    <h2>
+                        {{ tab.heading | escape }}
+                    </h2>
+
+                    <p class="al-subtitle">
+                        {{ tab.subtitle | escape }}
+                    </p>
+
+                </header>
+
+                <div class="al-columns{% if tab.timelines and tab.id == 'life-1' or tab.id == 'life-3' or tab.id == 'life-4'%} al-exchange{% endif %}">
+
+                    <div class="al-narratives">
+
+                        {% for paragraph in tab.intro %}
+
+                        <p>
+                            {{ paragraph | escape }}
+                        </p>
+
+                        {% endfor %}
+
+                        {% for item in tab.items %}
+
+                        <article class="al-article">
+
+                            <h3>
+                                {{ item.title | escape }}
+                            </h3>
+
+                            {% if item.distinction %}
+
+                            <p class="al-distinction">
+                                {{ item.distinction | escape }}
+                            </p>
+
+                            {% endif %}
+
+                            {% if item.meta %}
+
+                            <p class="al-meta">
+                                {{ item.meta | escape }}
+                            </p>
+
+                            {% endif %}
+
+                            {% for paragraph in item.paragraphs %}
+
+                            <p>
+                                {{ paragraph | escape }}
+                            </p>
+
+                            {% endfor %}
+
+                            {% if item.url %}
+
+                            <a
+                                class="al-resource"
+                                href="{{ item.url | escape }}"
+                            >
+                                {{ item.link | escape }} ↗
+                            </a>
+
+                            {% endif %}
+
+                            {% if item.steps %}
+
+                            <section class="al-teaching-approach">
+
+                                <p class="al-teaching-subtitle">
+                                    From curiosity to independent understanding.
+                                </p>
+
+                                <ol class="al-teaching-flow">
+
+                                    {% for step in item.steps %}
+
+                                    <li class="al-teaching-step">
+
+                                        <span class="al-step-number">
+                                            {% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}
+                                        </span>
+
+                                        <h4>
+                                            {{ step.title | escape }}
+                                        </h4>
+
+                                        <p>
+                                            {{ step.body | escape }}
+                                        </p>
+
+                                    </li>
+
+                                    {% endfor %}
+
+                                </ol>
+
+                            </section>
+
+                            {% endif %}
+
+                            {% if item.bullets %}
+
+                            <ul class="al-bullets">
+
+                                {% for bullet in item.bullets %}
+
+                                <li>
+                                    {{ bullet | escape }}
+                                </li>
+
+                                {% endfor %}
+
+                            </ul>
+
+                            {% endif %}
+
+                        </article>
+
+                        {% endfor %}
+
+                    </div>
+
+                    {% if tab.timelines %}
+
+                    <div class="al-presentations">
+
+                        {% for group in tab.timelines %}
+
+                        {% include life-timeline.html group=group %}
+
+                        {% endfor %}
+
+                    </div>
+
+                    {% endif %}
+
+                </div>
+
+            </section>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ '/assets/js/academic-life.js' | relative_url }}" defer></script>

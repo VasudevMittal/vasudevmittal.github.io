@@ -1,0 +1,33 @@
+
+<section class="al-timeline-group">
+    <h4>
+        {{ include.group.title | escape }}
+    </h4>
+
+    <ul class="al-timeline">
+        {% for entry in include.group.entries %}
+            <li>
+                <span class="al-year">
+                    {{ entry.year | escape }}
+                </span>
+
+                <span
+                    class="al-marker"
+                    aria-hidden="true"
+                ></span>
+
+                <div class="al-event">
+                    <strong>
+                        {{ entry.title | escape }}
+                    </strong>
+
+                    {% if entry.meta %}
+                        <span>
+                            {{ entry.meta | escape }}
+                        </span>
+                    {% endif %}
+                </div>
+            </li>
+        {% endfor %}
+    </ul>
+</section>

@@ -1,0 +1,175 @@
+- id: life-0
+  title: Overview
+  #heading: The broader responsibilities of science
+  subtitle: Scientific exchange, education and engagement.
+  intro:
+    - Beyond my research in cosmology, I am interested in the broader responsibilities of being a scientist — engaging with the scientific community, contributing to responsible research practices, communicating science across disciplines and audiences, and encouraging curiosity through teaching.
+    - My academic experiences have provided opportunities to explore these aspects of scientific life, from international scientific exchanges to physics education and public engagement.
+  items:
+    - title: Scientific exchange
+      paragraphs:
+        - My participation in the Lindau Nobel Laureate Meeting and interdisciplinary scientific meetings has encouraged me to reflect on research rigour and communication across disciplines.
+      url: '#life-1'
+      link: Explore scientific exchange
+    - title: Research and public responsibility
+      paragraphs:
+        - The Physics Foundation Scholar Scheme has provided opportunities to communicate fundamental research beyond conventional academic settings.
+      url: '#life-2'
+      link: Honours and recognition
+    - title: Sharing science
+      paragraphs:
+        - Teaching physics and participating in public engagement activities offer complementary ways to communicate scientific ideas.
+      url: '#life-4'
+      link: Explore outreach
+- id: life-1
+  title: Scientific Exchange
+  # heading: Science through dialogue
+  subtitle: Exchanging ideas across disciplines, institutions and generations.
+  items:
+    - title: MaxEnt International Workshop
+      distinction: Best Presentation Award
+      meta: Auckland, New Zealand · 2025
+      paragraphs:
+        - MaxEnt brought together researchers applying Bayesian inference and statistical methods across diverse scientific and engineering disciplines. Participating in the workshop allowed me to explore statistical approaches employed outside cosmology and communicate my research to an interdisciplinary scientific audience.
+        - I presented my work on extending the Ellis–Baldwin test of the cosmic dipole by incorporating source flux information and accounting for selection effects. Communicating this research beyond my immediate field was a valuable exercise in explaining both its statistical methodology and its underlying cosmological motivation.
+    - title: CosmoVerse School @ Sofia
+      distinction: Runner-up for Best Presentation
+      meta: Sofia, Bulgaria · 2026
+      paragraphs:
+        - At the CosmoVerse School, I presented my research on the cosmic dipole in the Quaia quasar catalogue to fellow early-career cosmologists.
+        - The three-minute presentation was an exercise in distilling the motivation, methodology and significance of a technical investigation into its essential scientific message while maintaining scientific rigour.
+  timelines:
+    - title: Upcoming presentations
+      entries:
+        - {year: 2027, title: 45th Annual Meeting of the Astronomical Society of India, meta: 'Poster · Varanasi, India'}
+        - {year: 2027, title: 34th IAGRG Meeting, meta: 'Kochi, India'}
+    - title: Conferences & workshops
+      entries:
+        - {year: 2026, title: Cosmology from Home, meta: 'Invited presentation · Online'}
+        - {year: 2026, title: The Non-Gaussian Universe, meta: 'Crete, Greece'}
+        - {year: 2026, title: CosmoVerse School, meta: 'Sofia, Bulgaria'}
+        - {year: 2025, title: 44th MaxEnt International Workshop, meta: 'Auckland, New Zealand'}
+        - {year: 2025, title: Alpine Cosmology Workshop, meta: 'Innsbruck, Austria'}
+        - {year: 2022, title: Indian Planetary Science Conference, meta: Online}
+        - {year: 2021, title: National Students Symposium on Physics, meta: 'Bengaluru, India'}
+    - title: Institutional seminars
+      entries:
+        - {year: 2026, title: 'Institut d’Astrophysique de Paris', meta: 'Seminar Universe · France'}
+        - {year: 2026, title: 'Space Applications Centre, ISRO', meta: 'Invited seminar · India'}
+        - {year: 2026, title: IIT Gandhinagar, meta: 'Department of Physics · India'}
+        - {year: 2025, title: University of Cologne, meta: 'I. Institute of Physics · Germany'}
+        - {year: 2025, title: IIT Kanpur, meta: 'SPASE Department · India'}
+        - {year: 2025, title: Jamia Millia Islamia, meta: 'Centre for Theoretical Physics · India'}
+    - title: Research visits
+      entries:
+        - {year: 2023, title: University of Sydney, meta: Visiting Research Student}
+        - {year: 2023, title: Bielefeld University, meta: DAAD-WISE Fellow}
+        - {year: 2022, title: Tata Institute of Fundamental Research, meta: INSPIRE-SHE Fellow}
+        - {year: 2021, title: Shiv Nadar University, meta: Science Academies Summer Fellow}
+- id: life-2
+  title: Honours & Recognition
+  # heading: Recognition and opportunity
+  subtitle: Selected distinctions and the experiences they made possible.
+  items:
+    - title: 73rd Lindau Nobel Laureate Meeting
+      distinction: Young Scientist Participant
+      meta: Lindau, Germany · 2024
+      paragraphs:
+        - The Lindau Nobel Laureate Meeting provided me with the opportunity to interact with Nobel laureates and fellow researchers in an intimate academic setting over the course of a week. 
+          These interactions encouraged me to reflect on the importance of scientific rigour, responsible research practices and the responsibilities that researchers have towards society at large.
+          Beyond the meeting itself, I contributed to a collaborative initiative to formulate guidelines for reducing bias in the review procedures for fellowships and research grants.
+    - title: Physics Foundation Scholarship
+      meta: University of Sydney · 2024–2028
+      paragraphs:
+        - 'Being a Physics Foundation Scholar brings with it a dual responsibility: pursuing rigorous scientific research and learning to communicate science to the broader community. 
+          The scholarship has provided me with opportunities to engage with emerging research frontiers, including artificial intelligence, as well as broader considerations surrounding science, such as its legal aspects.
+          Through the Foundation, I have also had the opportunity to present my research to members of the Australian industry and philanthropic communities. These interactions have encouraged me to think about how fundamental scientific research can be communicated beyond conventional academic settings.'
+      url: https://www.sydney.edu.au/science/schools/school-of-physics/physics-foundation/scholar-scheme.html
+      link: Physics Foundation Scholar Scheme
+    # - title: CosmoVerse School
+    #   distinction: Runner-up for Best Presentation
+    #   meta: Sofia, Bulgaria · 2026
+    # - title: MaxEnt International Workshop
+    #   distinction: Best Presentation Award
+    #   meta: Auckland, New Zealand · 2025
+    # - title: Lindau Nobel Laureate Meeting
+    #   distinction: Young Scientist Participant
+    #   meta: Germany · 2024
+    - title: DAAD-WISE Fellowship
+      meta: Bielefeld University · 2023
+- id: life-3
+  title: Teaching & Mentoring
+  # heading: Teaching through curiosity
+  subtitle: From conceptual understanding to independent reasoning.
+  items:
+    - title: #My approach to teaching
+      paragraphs:
+        - My approach to teaching physics is adaptive and centred on developing curiosity, conceptual understanding and independent reasoning.
+        - I often begin a tutorial with a challenging question designed to stimulate curiosity. Through discussion and guided questioning, I work with students to develop their conceptual understanding before encouraging them to undertake mathematical calculations independently.
+        - Finally, I ask students to explain and interpret their results in their own words, providing an opportunity to assess understanding beyond the ability to perform a calculation.
+      steps:
+        - {title: Curiosity, body: Pose a challenging physical question.}
+        - {title: Understanding, body: Explore concepts through discussion.}
+        - {title: Application, body: Work through the mathematics independently.}
+        - {title: Reflection, body: Explain and interpret the results.}
+    # - title: Qualifications & training
+    #   bullets:
+    #     - Completed the University of Sydney’s Casual Academic Training Program (CATP), exploring teaching techniques and methodologies over two years.
+    #     - Ranked 49th among approximately 34,000 applicants in India's National Eligibility Test (Physics), assessing eligibility for assistant professorships.
+  timelines:
+    - title: Teaching experience · University of Sydney
+      entries:
+        - {year: 2026, title: Mechanics Laboratory, meta: First-year laboratory demonstrator}
+        - {year: 2025, title: Quantum Mechanics & Electromagnetism, meta: Second-year tutor}
+        - {year: 2025, title: Optics & Thermodynamics, meta: Second-year tutor}
+    - title: Qualifications & Training
+      entries:
+        - {year: 2026, title: Casual Academic Training Program, meta: University of Sydney}
+        - {year: 2023, title: India's National Eligibility Test (Physics), meta: Ranked 49 among ≈ 34000 applicants}
+- id: life-4
+  title: Outreach
+  # heading: Science beyond academia
+  subtitle: Communicating scientific ideas and uncertainty to wider audiences.
+  items:
+    - title: The Cosmic Whodunit
+      distinction: Second Place · Science Communication Challenge
+      meta: OzGrav ECR Workshop and Retreat · 2026
+      paragraphs:
+        - The Cosmic Whodunit was a collaborative science communication exercise centred on a hypothetical gravitational-wave observation.
+        - Working as a team, we were tasked with producing a series of short newspaper reports communicating the evolving understanding of a merger observed by LIGO. As new observational evidence became available, each successive report had to reflect our revised understanding of the event.
+        - The exercise highlighted the importance of communicating scientific uncertainty, updating conclusions in light of new evidence, and maintaining accuracy while making scientific developments accessible to the general public.
+  timelines:
+    - title: Public engagement
+      entries:
+        - {year: 2026, title: Testing the Cosmological Principle, meta: 'Hosted discussion · Cosmology from Home'}
+        - {year: 2026, title: How to find a PhD in Physics, meta: RVS College}
+        - {year: 2026, title: 'Is the Universe isotropic?', meta: Western Sydney Amateur Astronomy Group}
+        - {year: 2026, title: Cosmic Dipole tension, meta: 'Indian Physics Association, IIT Roorkee'}
+        - {year: 2025, title: Computational Physics Discussion Forum, meta: University of Sydney}
+        - {year: 2025, title: Alumni talk, meta: IISER Mohali}
+        - {year: 2024, title: Masters research talk, meta: 'Astronomy Club, IISER Mohali'}
+- id: life-5
+  title: Academic Service
+  # heading: Contributing to the scientific community
+  subtitle: Responsible research, peer review and scientific societies.
+  items:
+    - title: Responsible research
+      paragraphs:
+        - I am a member of the Lindau Guidelines formulation team. 
+          These guidelines aim to foster cooperation in the scientific community so as to enable the free flow of data and knowledge.
+          I contributed to `Goal 07' of the guidelines, which focuses on reducing bias in review procedures for fellowships and research grants.
+      url: https://www.lindau-nobel.org/how-to-create-bias-free-review-procedures-for-fellowships-and-research-grants/
+      link: Read about the Goal 7
+    - title: Scientific peer review
+      bullets:
+        - Monthly Notices of the Royal Astronomical Society (since 2025)
+        - Scientific Reports (since 2025)
+        - Discover Space (since 2026)
+    - title: Scientific communities
+      bullets:
+        - SKA Cosmology Working Group — Member
+        - OzGrav — Affiliate
+        - Astronomical Society of Australia — Member
+        - Astronomical Society of India — Life Member
+        - Indian Association for General Relativity and Gravitation — Life Member
+        - Indian Association of Physics Teachers — Life Member
